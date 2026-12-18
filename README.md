@@ -1,12 +1,5 @@
 ```text
- _  __            _
-| |/ /__ _ _   _  | | _____
-| ' // _` | | | | | |/ / _ \
-| . \ (_| | |_| | |   <  __/
-|_|\_\__,_|\__, | |_|\_\___|
-           |___/
 
-> Software Developer
 > Always learning, always building.
 
 [ LANGUAGES ]

@@ -2,7 +2,7 @@
 
 > Always learning, always building.
 
-[ LANGUAGES ]
+[ Stack ]
   ├── Node.js
   └── Lua
 
@@ -11,4 +11,5 @@
   └── Game Development
 
 > Stay curious. Keep building.
+
 ```
